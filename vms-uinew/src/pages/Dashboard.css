@@ -1,0 +1,249 @@
+/* ===== Global ===== */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f1115;
+  color: #e5e7eb;
+}
+
+/* ===== Topbar ===== */
+.topbar {
+  background: rgba(25, 28, 36, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #2a2f3a;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+}
+
+.tab {
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #cbd5e1;
+  transition: 0.2s ease;
+}
+
+.tab:hover {
+  background: #1f2430;
+}
+
+.tab.active {
+  background: #2563eb;
+  color: white;
+  font-weight: 500;
+}
+
+/* ===== Add Device Button ===== */
+.add-btn {
+  background: #2563eb;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ===== Layout ===== */
+.content {
+  display: flex;
+  flex: 1;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 260px;
+  background: #151922;
+  border-right: 1px solid #2a2f3a;
+  padding: 14px;
+}
+
+.filter-input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #2a2f3a;
+  background: #0f1115;
+  color: #e5e7eb;
+  margin-bottom: 18px;
+  outline: none;
+}
+
+.filter-input:focus {
+  border-color: #2563eb;
+}
+
+/* Folder title */
+.folder-title {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #9ca3af;
+  margin-bottom: 10px;
+}
+
+/* ===== Camera item ===== */
+.camera-item {
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.camera-item:hover {
+  background: #1f2430;
+}
+
+.camera-item.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Camera action buttons */
+.actions button {
+  border: none;
+  background: transparent;
+  color: #cbd5e1;
+  cursor: pointer;
+  margin-left: 6px;
+  font-size: 14px;
+}
+
+.actions button:hover {
+  color: white;
+}
+
+/* ===== Video Area ===== */
+.video-area {
+  flex: 1;
+  background: radial-gradient(circle at center, #1c2230, #0f1115);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-player {
+  width: 92%;
+  height: 92%;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+/* Empty message */
+.no-camera {
+  font-size: 18px;
+  color: #9ca3af;
+}
+
+/* ===== Popup (Add/Edit Device) ===== */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-content {
+  background: #151922;
+  padding: 22px;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.popup-content h3 {
+  margin-bottom: 14px;
+}
+
+.popup-content input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #2a2f3a;
+  background: #0f1115;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.popup-content input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+/* Form buttons */
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.form-buttons button {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-buttons button:first-child {
+  background: #2563eb;
+  color: white;
+}
+
+.form-buttons button:last-child {
+  background: #374151;
+  color: white;
+}
+
+.form-buttons button:first-child:hover {
+  background: #1d4ed8;
+}
+
+.form-buttons button:last-child:hover {
+  background: #4b5563;
+}
+.camera-label{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.actions{
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.actions button{
+  border:none;
+  background:transparent;
+  cursor:pointer;
+  color:#9ca3af;
+  padding:4px;
+  border-radius:4px;
+}
+
+.actions button:hover{
+  background:#1f2430;
+  color:white;
+}
